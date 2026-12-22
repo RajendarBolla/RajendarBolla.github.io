@@ -1,14 +1,14 @@
-[Bolla Rajendar](#top)
+[Rajendar Bolla](#top)
 
 [Experience](#experience) [Skills](#skills) [Projects](#projects) [Contact](#contact)
 
-BR
+Rajendar Bolla
 
 I AM A
 
-# API Tester
+# Performance Tester
 
-Hello! I'm **Bolla Rajendar**, a **Senior SDET I** at **[ADTECH Corp](https://adtechcorp.io/)** with 5+ years of experience in UI, API, and performance test automation. I build scalable frameworks with Playwright, Selenium, and REST Assured, and integrate them into Azure DevOps and Jenkins pipelines for continuous testing.
+Hello! I'm **Rajendar Bolla**, a **Senior SDET I** at **[ADTECH Corp](https://adtechcorp.io/)** with 5+ years of experience in UI, API, and performance test automation. I build scalable frameworks with Playwright, Selenium, and REST Assured, and integrate them into Azure DevOps and Jenkins pipelines for continuous testing.
 
 **5+** Years Experience
 
@@ -120,4 +120,4 @@ Based in Hyderabad, India
 
 [EMAIL **bollarajendar218@gmail.com**](mailto:bollarajendar218@gmail.com) [LINKEDIN **Connect with me**](https://in.linkedin.com/in/bolla-rajendar218) [GITHUB **Explore my code**](https://github.com/RajendarBolla/Robotframework_Web_Automation)
 
-© 2026 Bolla Rajendar
+© 2026 Rajendar Bolla
