@@ -121,6 +121,8 @@ h2.big::after{display:none}
 .when,.tags span,.crow small,.iam,.chips span{font-family:"JetBrains Mono",ui-monospace,monospace}
 .chips span{font-size:13px}
 .when{font-size:13px}
+#skills .chips span{display:inline-flex;align-items:center;gap:8px}
+#skills .chips img{width:20px;height:20px;padding:2px;background:#fff;border-radius:6px;flex:none}
 footer{color:var(--muted);font-size:14px;border-top:3px solid transparent;border-image:linear-gradient(90deg,var(--accent),var(--accent2)) 1;background:rgba(0,0,0,.2)}
 .foot{max-width:1100px;margin:auto;padding:28px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .soc{display:flex;gap:14px}
@@ -177,7 +179,7 @@ footer{color:var(--muted);font-size:14px;border-top:3px solid transparent;border
     <div class="card"><h3>API and web services</h3><div class="chips"><span>REST Assured</span><span>Postman</span><span>Newman</span><span>JSON</span><span>XML</span></div></div>
     <div class="card"><h3>CI/CD and DevOps</h3><div class="chips"><span>Azure DevOps Pipelines</span><span>Jenkins</span><span>Git</span><span>GitHub Actions</span><span>npm/Newman</span></div></div>
     <div class="card"><h3>Performance and quality</h3><div class="chips"><span>JMeter</span><span>Lighthouse</span><span>Functional</span><span>Integration</span><span>Regression</span><span>Smoke</span><span>End-to-end</span></div></div>
-    <div class="card"><h3>Data and tools</h3><div class="chips"><span>SQL</span><span>Azure Boards</span><span>Azure Test Plans</span><span>JIRA</span><span>Confluence</span></div></div>
+    <div class="card"><h3>Data and tools</h3><div class="chips"><span>SQL</span><span>Azure Boards</span><span>Azure Test Plans</span><span>JIRA</span></div></div>
     <div class="card"><h3>Delivery</h3><div class="chips"><span>Agile/Scrum</span><span>SDLC</span><span>STLC</span><span>Defect lifecycle</span><span>Test strategy</span><span>Test planning</span><span>UAT/release support</span><span>Prod/release support</span></div></div>
   </div>
 </section>
@@ -229,6 +231,15 @@ document.getElementById('theme').addEventListener('click',function(){
   var r=document.documentElement,cur=r.getAttribute('data-theme');
   if(!cur){cur=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
   r.setAttribute('data-theme',cur==='dark'?'light':'dark');
+});
+var icons={'Playwright':['playwright','2EAD33'],'Selenium WebDriver':['selenium','43B02A'],'Robot Framework':['robotframework','000000'],'Python':['python','3776AB'],'Cucumber':['cucumber','23D96C'],'Postman':['postman','FF6C37'],'Newman':['postman','FF6C37'],'JSON':['json','000000'],'Azure DevOps Pipelines':['azuredevops','0078D7'],'Jenkins':['jenkins','D24939'],'Git':['git','F05032'],'GitHub Actions':['githubactions','2088FF'],'npm/Newman':['npm','CB3837'],'JMeter':['apachejmeter','D22128'],'Lighthouse':['lighthouse','F44B21'],'Azure Boards':['azuredevops','0078D7'],'Azure Test Plans':['azuredevops','0078D7'],'JIRA':['jira','0052CC']};
+document.querySelectorAll('#skills .chips span').forEach(function(c){
+  var m=icons[c.textContent.trim()];
+  if(!m)return;
+  var i=new Image();i.alt='';i.width=20;i.height=20;i.loading='lazy';
+  i.onerror=function(){i.remove()};
+  i.src='https://cdn.simpleicons.org/'+m[0]+'/'+m[1];
+  c.insertBefore(i,c.firstChild);
 });
 var titles=['Senior SDET','Automation Tester','Performance Tester','API Tester','Quality Engineer'],ti=0,rot=document.getElementById('rotator');
 setInterval(function(){
