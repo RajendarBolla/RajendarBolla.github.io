@@ -14,7 +14,7 @@ Hello! I'm **Rajendar Bolla**, a **Senior SDET I** at **[ADTECH Corp](https://ad
 
 **5** Domains
 
-**60%** Fewer Test Failures
+**70%** Reduced Test Failures
 
 [bollarajendar218@gmail.com](mailto:bollarajendar218@gmail.com) [LinkedIn Profile](https://in.linkedin.com/in/bolla-rajendar218)
 
@@ -24,7 +24,7 @@ Hello! I'm **Rajendar Bolla**, a **Senior SDET I** at **[ADTECH Corp](https://ad
 
 ### Senior SDET I, ADTECH Corp
 
-- Implemented AI-based self-healing locator logic in the existing framework, reducing test failures by 60% and locator creation effort by 80%.
+- Implemented AI-based self-healing locator logic in the existing framework, reducing test failures by 70% and locator creation effort by 80%.
 - Built a Playwright MCP proof of concept that uses AI/Copilot natural-language prompts for zero-code test execution.
 - Analyzed client requirements, estimated testing effort, identified risks, joined sprint planning and defect triage, and supported release sign-off.
 - Reviewed automation code, mentored teammates, ran KT sessions, and set framework best practices.
@@ -96,7 +96,7 @@ JMeter Lighthouse Azure DevOps
 
 ### AI Self-Healing Locators and Playwright MCP
 
-- Added AI-based self-healing locator logic, cutting test failures by 60% and locator creation effort by 80%.
+- Added AI-based self-healing locator logic, cutting test failures by 70% and locator creation effort by 80%.
 - Ran a Playwright MCP proof of concept using Copilot natural-language prompts for zero-code test execution.
 
 AI Playwright MCP Self-healing Copilot
